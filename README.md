@@ -36,6 +36,10 @@ An ESP32-based air mouse that converts hand tilt into wireless cursor movement. 
 | SCL | GPIO22 | I²C clock |
 | AD0 | GND | Selects I²C address `0x68` |
 
+## Circuit Diagram
+
+![Smart Bluetooth Air Mouse Circuit Diagram](C:\Users\Rohith Kannan\OneDrive\Pictures\Screenshots\Screenshot 2026-12-26 203653.png)
+
 ### Push buttons
 
 | Button | ESP32 connection | Other terminal |
