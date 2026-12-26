@@ -38,7 +38,7 @@ An ESP32-based air mouse that converts hand tilt into wireless cursor movement. 
 
 ## Circuit Diagram
 
-![Smart Bluetooth Air Mouse Circuit Diagram](C:\Users\Rohith Kannan\OneDrive\Pictures\Screenshots\Screenshot 2026-12-26 203653.png)
+![Smart Bluetooth Air Mouse Circuit Diagram](C:\Users\Rohith Kannan\OneDrive\Tài liệu)
 
 ### Push buttons
 
